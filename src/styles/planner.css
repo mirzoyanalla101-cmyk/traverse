@@ -1,0 +1,19 @@
+.planner { display: grid; gap: var(--space-5); }
+@media (min-width: 60rem) { .planner { grid-template-columns: 20rem 1fr; align-items: start; } .plan-form { position: sticky; top: calc(var(--header-h) + var(--space-4)); } }
+.plan-form { border: 2px solid var(--ink); padding: var(--space-4); background: var(--paper-2); }
+.stepper { display: grid; grid-template-columns: var(--tap) 1fr var(--tap); }
+.stepper button { border: 2px solid var(--line-strong); background: var(--paper); font-size: 1.4rem; font-weight: 700; cursor: pointer; }
+.stepper input { text-align: center; border-left: 0; border-right: 0; border-radius: 0; }
+.pace label { font-weight: 400; font-size: var(--step--1); margin-top: var(--space-2); }
+.plan-summary { font-size: var(--step-1); font-weight: 600; }
+.method { font-size: var(--step--1); color: var(--ink-2); max-width: var(--measure); border-left: 3px solid var(--line-strong); padding-left: var(--space-3); }
+.plan-notes { border: 2px solid var(--ink); background: var(--warn-bg); padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; max-width: 46rem; }
+.plan-notes h3 { font-size: var(--step-0); }
+.plan-notes ul { margin: 0; padding-left: 1.2em; }
+.itinerary { list-style: none; padding: 0; max-width: 46rem; }
+.day { border-top: 2px solid var(--ink); padding: var(--space-3) 0; }
+.day h3 { font-size: var(--step-1); margin-bottom: var(--space-1); }
+.day p { margin-bottom: var(--space-1); }
+.day-n { display: inline-block; margin-right: 0.4em; padding: 0 0.35em; background: var(--ink); color: var(--paper); font-size: var(--step--1); vertical-align: 2px; }
+.workings { color: var(--ink-2); }
+.print-only { display: none; }

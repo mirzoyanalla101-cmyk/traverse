@@ -1,0 +1,17 @@
+/* Printed plans and stage pages: people fold these into a pocket. */
+@media print {
+  @page { margin: 12mm; }
+  body { font-size: 10.5pt; background: #fff; }
+  .site-header, .site-footer, .skip, .no-print, .prevnext, .map-slot, .stage-map, .actions, .dev { display: none !important; }
+  .print-only { display: block; font-size: 9pt; }
+  .wrap { max-width: none; padding: 0; }
+  .page-head, .stage-head { padding-top: 0; }
+  h1 { font-size: 16pt; } h2 { font-size: 13pt; } h3 { font-size: 11.5pt; }
+  .planner { display: block; }
+  .facts { grid-template-columns: repeat(4, 1fr); }
+  .facts b { font-size: 12pt; }
+  .day, .sec, .notice, li { break-inside: avoid; }
+  a { text-decoration: none; }
+  .notice-warning, .plan-notes, .hazard-key { background: none; }
+  .stamp-stale { background: none; text-decoration: underline; }
+}

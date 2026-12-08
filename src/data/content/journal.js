@@ -1,0 +1,13 @@
+// Five journal posts from the association. Plain, dated, signed.
+export const posts = [
+  { slug: 'winter-rooms-2026', date: '2026-11-24', author: 'Marta Ordás, hut volunteer', title: 'The winter rooms are open',
+    body: ['The three huts on the high section closed for the season at the end of September. Their winter rooms are open: Vegaredonda has six places, Peñaxuntas and the Cordal hut four each. None has a stove. Bring a winter sleeping bag and a way to melt snow.', 'Please close the outer door properly. Last winter a door left open let in enough snow to fill the room to the bunks, and the volunteers who dug it out in May would rather not do it again.'] },
+  { slug: 'nora-storm', date: '2026-10-28', author: 'Xuan Peláez, east section coordinator', title: 'After the October storm',
+    body: ['The storm of 19 October put two metres of water through the Nora valley. The ford on stage 15 has moved about five metres downstream; the new line is waymarked. The marker post with the white band has been replaced.', 'We have not yet been able to check the footbridge at Les Bories. Until we have, the conditions page says so. If you cross it, tell us what you found.'] },
+  { slug: 'waymarking-weekend', date: '2026-09-15', author: 'The association', title: 'Forty people, nine stages, one weekend',
+    body: ['The September waymarking weekend repainted 1,140 marks on stages 4 to 12 and replaced eleven signposts. Thanks to everyone who came, and to the Casa del Puerto in Viadangos for feeding forty people on a Saturday night.', 'The next one is in May. Nobody needs experience; we provide paint, brushes and a volunteer who knows the stage.'] },
+  { slug: 'why-we-date-everything', date: '2026-06-30', author: 'Elena Riaño, site editor', title: 'Why every fact on this site has a date',
+    body: ['A walker emailed in May to say she had walked eleven kilometres to a guesthouse that had closed two years earlier. Our page still listed it. The information had been true when someone wrote it, and nobody had checked since.', 'So now every practical fact carries the date it was last checked and who checked it. After a year it is marked as not recently checked. After two years we stop showing it and say plainly that we do not know. A blank is more useful than a confident mistake.'] },
+  { slug: 'new-bivouac-hut', date: '2026-05-30', author: 'The association', title: 'Brañagallones bivouac hut reopens',
+    body: ['The old shepherds’ hut at Brañagallones, at km 8.9 of stage 12, has a new roof and eight bunks. It is unstaffed and free. It shortens the 35 km without beds between Majada Brava and Viadangos to 26 km.', 'The spring is 50 m below the hut, on the path to Soto. There is no stove and no mattresses.'] },
+];
